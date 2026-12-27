@@ -2,7 +2,7 @@
 
 **Applied AI & Full-Stack Engineer** | Informatics Student at **Universitas Negeri Padang**
 
-Working with a forward-deployed engineering mindset: taking ambiguous real-world problems from field discovery to shipped AI and software systems. Member of **[Infitech (infinity-technologi)](https://github.com/infinity-technologi)** ([infitech.or.id](https://www.infitech.or.id/)).
+Working with a forward-deployed engineering mindset: taking ambiguous real-world problems from field discovery to shipped AI and software systems. Member of **[Infitech (infinity-technologi)](https://github.com/infinity-technologi)**.
 
 <p>
   <a href="https://www.linkedin.com/in/muhammad-rafi-fatihul-ihsan-mrfi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
