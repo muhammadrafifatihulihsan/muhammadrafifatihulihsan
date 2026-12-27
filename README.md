@@ -9,6 +9,7 @@ Working with a forward-deployed engineering mindset — taking ambiguous real-wo
   <a href="https://huggingface.co/muhammadrafifatihulihsan"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=111827" alt="Hugging Face" /></a>
   <a href="mailto:rafifatihulihsanm@gmail.com"><img src="https://img.shields.io/badge/Email-rafifatihulihsanm%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
 ## Tech Stack
 
 <p>
@@ -48,3 +49,4 @@ Concise overviews and outcomes — reach out via LinkedIn or email for a demo or
 - Top 50 National Finalist, BudayaGO! 2025 (Ministry of Culture RI) — Minangverse
 - Contestant, GEMASTIK XVIII 2025 (Programming Division I)
 - Participant, NovoClub Batch 4 by ParagonCorp (UMKM Accelerator Hub)
+
