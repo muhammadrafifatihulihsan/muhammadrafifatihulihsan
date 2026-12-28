@@ -1,6 +1,6 @@
 ﻿# Muhammad Rafi Fatihul Ihsan
 
-**Applied AI & Full-Stack Engineer** | Informatics Student at **Universitas Negeri Padang**
+**Backend & Applied AI Engineer** | Informatics Student at **Universitas Negeri Padang**
 
 Working with a forward-deployed engineering mindset: taking ambiguous real-world problems from field discovery to shipped AI and software systems.
 
