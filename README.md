@@ -1,8 +1,8 @@
-﻿# Muhammad Rafi Fatihul Ihsan
-
-**Backend & Applied AI Engineer** | Informatics Student at **Universitas Negeri Padang**
-
-Working with a forward-deployed engineering mindset: taking ambiguous real-world problems from field discovery to shipped AI and software systems.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Muhammad Rafi Fatihul Ihsan - Backend & Applied AI Engineer" src="./assets/header-light.svg" width="100%" />
+</picture>
 
 <p>
   <a href="https://www.linkedin.com/in/rafifatihulihsan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -10,11 +10,15 @@ Working with a forward-deployed engineering mindset: taking ambiguous real-world
   <a href="mailto:rafifatihulihsanm@gmail.com"><img src="https://img.shields.io/badge/Email-rafifatihulihsanm%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+Working with a forward-deployed engineering mindset: taking ambiguous real-world problems from field discovery to shipped AI and software systems.
+
 ## Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,dart,cpp,flutter,react,nodejs,postgres,mysql,redis,kafka,docker,pytorch,git&perline=8&theme=dark" alt="Tech Stack Icons" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg" />
+  <img alt="Tech Stack: Python, TypeScript, Dart, Flutter, React, PostgreSQL, Redis, Docker, PyTorch, Hugging Face, Ollama, OpenCV, Cloudflare, Google" src="./assets/tech-stack-light.svg" width="100%" />
+</picture>
 
 - **Backend & Systems:** Fastify, Express, PostgreSQL, MySQL, Redis, Apache Kafka, Supabase, Docker
 - **AI / ML:** PyTorch, Transformers, PEFT/QLoRA, bitsandbytes, YOLOv8, scikit-learn, RAG, Ollama
